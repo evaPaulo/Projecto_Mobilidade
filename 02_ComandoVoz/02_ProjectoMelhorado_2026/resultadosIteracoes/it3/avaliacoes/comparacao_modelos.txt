@@ -1,0 +1,8 @@
+COMPARAÇÃO DOS MODELOS
+
+Modelo              Accuracy  F1 macro  Falso aceite   Falsa rejeição
+svm                    0.925     0.926         0.200            0.050
+extra_trees            0.925     0.922         0.300            0.010
+mlp                    0.908     0.907         0.250            0.040
+random_forest          0.867     0.856         0.550            0.000
+knn                    0.867     0.853         0.600            0.000

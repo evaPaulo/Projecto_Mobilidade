@@ -1,0 +1,16 @@
+                      precision    recall  f1-score   support
+
+              FRENTE       0.83      1.00      0.91        20
+                TRAS       0.95      0.95      0.95        20
+            ESQUERDA       0.95      1.00      0.98        20
+             DIREITA       0.90      0.90      0.90        20
+                STOP       1.00      1.00      1.00        20
+COMANDO_NAO_DETETADO       0.93      0.70      0.80        20
+
+            accuracy                           0.93       120
+           macro avg       0.93      0.92      0.92       120
+        weighted avg       0.93      0.93      0.92       120
+
+Accuracy: 0.9250
+Taxa de falso aceite (rejeição classificada como comando): 0.3000
+Taxa de falsa rejeição (comando classificado como não detetado): 0.0100

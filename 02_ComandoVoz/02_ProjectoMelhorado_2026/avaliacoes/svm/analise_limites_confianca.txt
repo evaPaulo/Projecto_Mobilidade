@@ -1,0 +1,24 @@
+ANÁLISE DO LIMITE DE CONFIANÇA — SVM
+
+Gravações avaliadas: 120
+Regra: previsões de comando abaixo do limite passam a COMANDO_NAO_DETETADO.
+
+  Limite   Accuracy   F1 macro   Falso aceite   Falsa rejeição   Bloqueados
+----------------------------------------------------------------------------
+     0%      0.925      0.926         20.0%            5.0%            0
+    50%      0.933      0.934         15.0%            5.0%            1
+    55%      0.933      0.934         15.0%            5.0%            1
+    60%      0.933      0.934         15.0%            5.0%            1
+    65%      0.933      0.934         15.0%            5.0%            1
+    70%      0.925      0.928         10.0%            7.0%            4
+    75%      0.908      0.913         10.0%            9.0%            6
+    80%      0.883      0.891         10.0%           12.0%            9
+    85%      0.842      0.854         10.0%           17.0%           14
+    90%      0.808      0.828          5.0%           22.0%           20
+    95%      0.725      0.756          0.0%           33.0%           32
+
+Melhor F1 macro: limite 50% (F1=0.934, falso aceite=15.0%, falsa rejeição=5.0%).
+Menor falso aceite: limite 95% (falso aceite=0.0%, falsa rejeição=33.0%).
+
+Nota: a confiança do SVM é uma estimativa do modelo, não uma garantia de que a previsão esteja correta.
+O limite é escolhido com base neste conjunto de teste; o desempenho medido aqui é exploratório e pode ser otimista após o ajuste.
