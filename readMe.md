@@ -36,10 +36,11 @@ As versões disponibilizadas são protótipos académicos. Em particular, a apli
 
 ## Relatório
 
-O relatório final será acrescentado a este repositório após o seu fecho. Até lá, esta pasta contém apenas os projectos e os materiais que os acompanham.
+O relatório final contém a informação detalhada sobre a concepção, construção e desenvolvimento de cada um dos três projectos.
+Encontra-se na pasta a versão editável do relatório Mobi.tex.
 
 ## Autoria
 
-Eva Paulo — Universidade de Aveiro.
-
-Trabalhos académicos desenvolvidos entre 2023 e 2024, recuperados, revistos e documentados em 2026.
+Eva Paulo.
+Trabalhos académicos originais desenvolvidos entre 2023 e 2024, na Universidade de Aveiro.
+Foram recuperados, revistos e documentados em 2026.
